@@ -1,0 +1,75 @@
+.bubble {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #e21b70;
+    color: white;
+    border-radius: 50%;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.box {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 320px;
+    height: 420px;
+    background: #fff;
+    border: #111;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.header {
+    background: #e21b70;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.user {
+    text-align: right;
+    color: #e21b70;
+    margin: 5px 0;
+}
+
+.assistant {
+    text-align: left;
+    color: blue;
+    margin: 5px 0;
+}
+
+.input {
+    display: flex;
+    border-top: 1px solid #ddd;
+}
+
+.input input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    outline: none;
+}
+
+.input button {
+    background: #e21b70;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}

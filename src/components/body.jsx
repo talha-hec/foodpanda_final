@@ -2,6 +2,7 @@ import React from 'react';
 import SignupBox from '../assets/SignupBox.png';
 import Deal1 from '../assets/Deal1.png';
 import Deal2 from '../assets/Deal2.png';
+import Chatbot from './chatbot.jsx';
 import Article from './article.jsx';
 import './body.css';
 
@@ -44,6 +45,7 @@ function Body() {
                 </div>
             </section>
             <Article />
+            <Chatbot />
         </main>
     );
 }
