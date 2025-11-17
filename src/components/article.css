@@ -1,0 +1,38 @@
+.headings {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 35px 0 20px 0;
+  color: #1a1a1a;
+}
+
+.cuisinesBoxes{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.newBoxes{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.pepsiBoxes{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.homechefBoxes{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}

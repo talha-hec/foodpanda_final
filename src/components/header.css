@@ -1,0 +1,117 @@
+header {
+    font-family: "Poppins", sans-serif;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.CompanyLogoImg {
+    height: 32px;
+}
+
+.addressBox {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 540;
+    color: #111;
+}
+
+.LocationImg {
+    font-size: 22px;
+}
+
+.buttonBox {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btnLogin {
+    background: white;
+    cursor: pointer;
+    padding: 8px 14px;
+    border: 1px solid #111;
+    border-radius: 8px;
+}
+
+.btnSignup {
+    background: #e21b70;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 8px;
+}
+
+.langbutton {
+    background: white;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    border: none;
+    gap: 6px;
+}
+
+.Globeimg {
+    font-size: 22px;
+}
+
+.ArrowIcon {
+    color: #e60073;
+}
+
+.langDiv {
+    position: relative;
+}
+
+.dropdown {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    background: white;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    padding: 30px 20px;
+    width: 130px;
+    display: none;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #111;
+    font-size: 14px;
+}
+
+.check {
+    color: #e60073;
+}
+
+.langDiv:hover .dropdown {
+    display: block;
+}
+
+.Shoppingimg {
+    font-size: 20px;
+    color: #ccc;
+}
+
+.cart {
+    background: #eee;
+    cursor: pointer;
+    border-radius: 25px;
+    border: none;
+}

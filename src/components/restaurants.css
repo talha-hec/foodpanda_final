@@ -1,0 +1,69 @@
+.restaurantDiv {
+  width: 280px;
+  border-radius: 16px;
+  background: #fff;
+  overflow: hidden;
+  border: 1px solid #eee;
+  cursor: pointer;
+}
+
+.restrauntImg {
+  width: 100%;
+  height: 165px;
+}
+
+.belowImage {
+  padding: 2px 6px 8px;
+}
+
+.TopDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.RestrauntName {
+  font-size: 17px;
+  font-weight: 700;
+  color: #222;
+}
+
+.RestrauntRating {
+  background: #f0f0f0;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.RestrauntReview {
+  color: #555;
+  font-size: 13px;
+}
+
+.MidDiv {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+  gap: 4px;
+}
+
+.instoreText {
+  color: #e21b70;
+  font-weight: 600;
+}
+
+.lastDiv {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #444;
+}
+
+.dot {
+  font-size: 15px;
+  color: #999;
+}

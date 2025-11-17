@@ -1,0 +1,40 @@
+nav {
+    font-family: "Poppins", sans-serif;
+    background: white;
+    border-bottom: 1px solid #e6e6e6;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    height: 60px;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    z-index: 999;
+}
+
+.listbar {
+    list-style: none;
+    display: flex;
+    font-size: 15px;
+    font-weight: 550;
+    gap: 40px;
+    color: #999;
+    margin-left: 30px;
+}
+
+.listbar li {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 8px;
+    padding-bottom: 18px;
+}
+
+.currentTab {
+    color: #444;
+    border-bottom: 4px solid black;
+}
+
+
+.navLogo {
+    font-size: 20px;
+}
